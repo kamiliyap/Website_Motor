@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artikel - Aerox Club</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================
+       NAVBAR
+    ========================== */
+    .navbar {
+      background-color: #000;
+    }
+
+    .navbar-brand,
+    .nav-link {
+      color: white !important;
+      font-weight: 600;
+    }
+
+    /* =========================
+       ARTIKEL SECTION
+    ========================== */
+    #artikel {
+      max-width: 900px;
+      margin: 100px auto 60px;
+      padding: 20px;
+    }
+
+    #artikel h2 {
+      text-align: center;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    #artikel .description {
+      text-align: center;
+      color: #555;
+      margin-bottom: 40px;
+    }
+
+    #artikel article {
+      background: #fff;
+      border-radius: 10px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #artikel article:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    }
+
+    #artikel h3 {
+      color: #004aad;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    #artikel small {
+      display: block;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    #artikel p {
+      color: #444;
+      line-height: 1.6;
+    }
+
+    #artikel .read-more {
+      display: inline-block;
+      margin-top: 10px;
+      color: #004aad;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    #artikel .read-more:hover {
+      text-decoration: underline;
+    }
+
+    /* =========================
+       BERITA SECTION
+    ========================== */
+    .berita {
+      padding: 100px 0 60px;
+    }
+
+    .berita h2 {
+      text-align: center;
+      font-weight: 700;
+      margin-bottom: 40px;
+    }
+
+    .berita .card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    /* =========================
+       FOOTER
+    ========================== */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 30px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Aerox Club</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <!-- Dropdown: Tentang -->
+          <li class="nav-item dropdown">
+            <a
+              class="nav-link dropdown-toggle"
+              href="#"
+              role="button"
+              data-bs-toggle="dropdown"
+            >
+              Tentang
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="About.html">Tentang Kami</a></li>
+              <li><a class="dropdown-item" href="visi.html">Visi & Misi</a></li>
+              <li><a class="dropdown-item" href="Profil.html">Profil</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="Produk.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link" href="Galeri.html">Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="Daftar.html">Klien</a></li>
+          <li class="nav-item"><a class="nav-link" href="Kontak.html">Kontak</a></li>
+          <li class="nav-item">
+            <a class="nav-link active" href="Artikel.html">Artikel</a>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="event.html">Event</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================
+       BERITA & ARTIKEL
+  ========================== -->
+  <section class="berita" id="berita">
+    <div class="container">
+      <h2>📰 Berita & Artikel Terbaru</h2>
+      <div class="row g-4">
+        <!-- Artikel 1 -->
+        <div class="col-md-4">
+          <div class="card news-card shadow-sm">
+            <img src="img/airox_files/turingpuncak.jpg" alt="Berita 1" />
+            <div class="card-body">
+              <h5 class="card-title">Aerox Club Touring ke Puncak</h5>
+              <p class="card-text">
+                Puluhan anggota Aerox Club mengadakan touring seru ke Puncak
+                dengan tema "Ride with Brotherhood".
+              </p>
+              <a
+                href="https://www.youtube.com/watch?v=_mkoRX43_F0"
+                class="btn btn-sm btn-dark"
+              >Baca Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artikel 2 -->
+        <div class="col-md-4">
+          <div class="card news-card shadow-sm">
+            <img src="img/airox_files/turingmodif.jpg" alt="Berita 2" />
+            <div class="card-body">
+              <h5 class="card-title">Tips Modifikasi Aerox untuk Touring</h5>
+              <p class="card-text">
+                Dapatkan inspirasi modifikasi Aerox agar lebih nyaman dan aman
+                untuk perjalanan jarak jauh.
+              </p>
+              <a
+                href="https://www.gridoto.com/read/224174046/mau-modifikasi-yamaha-aerox-155-ini-sederet-tips-dan-inspirasinya"
+                class="btn btn-sm btn-dark"
+              >Baca Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artikel 3 -->
+        <div class="col-md-4">
+          <div class="card news-card shadow-sm">
+            <img src="img/airox_files/yamahagathering.jpg" alt="Berita 3" />
+            <div class="card-body">
+              <h5 class="card-title">
+                Yamaha Gathering Team Aerox Alpha I CNN Drive
+              </h5>
+              <p class="card-text">
+                Dalam kegiatan ini, para rider berbagi pengalaman, menjalin
+                solidaritas, serta menikmati keseruan touring bersama di bawah
+                dukungan penuh Yamaha Indonesia.
+              </p>
+              <a
+                href="https://oto.viralnews.id/community/2566471259/gathering-team-aerox-kembali-guncang-jakarta-diramaikan-kontes-modifikasi-hingga-night-ride"
+                class="btn btn-sm btn-dark"
+              >Baca Selengkapnya</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer>
+    <div class="container">
+      &copy; 2025 Club Motor Aerox. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

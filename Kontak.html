@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak Kami | Aerox Club</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Aerox Club</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <!-- Dropdown: Tentang -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Tentang
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="About.html">Tentang Kami</a></li>
+            <li><a class="dropdown-item" href="visi.html">Visi & Misi</a></li>
+            <li><a class="dropdown-item" href="Profil.html">Profil</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="Produk.html">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="Galeri.html">Galeri</a></li>
+        <li class="nav-item"><a class="nav-link" href="Daftar.html">Klien</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Kontak.html">Kontak</a></li>
+        <li class="nav-item"><a class="nav-link active" href="Artikel.html">Artikel</a></li>
+        <li class="nav-item"><a class="nav-link" href="event.html">Event</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- KONTEN UTAMA -->
+<div class="container my-5 pt-5">
+  <h2 class="text-center mb-4">Hubungi Kami</h2>
+  <p class="text-center mb-5">Punya pertanyaan atau ingin bergabung dengan Aerox Club? Silakan isi form di bawah atau hubungi kami langsung.</p>
+
+  <div class="row g-4">
+    <!-- FORM -->
+    <div class="col-md-6">
+      <form>
+        <div class="mb-3">
+          <label for="nama" class="form-label">Nama</label>
+          <input type="text" class="form-control" id="nama" placeholder="Nama lengkap Anda" required>
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="Alamat email" required>
+        </div>
+        <div class="mb-3">
+          <label for="pesan" class="form-label">Pesan</label>
+          <textarea class="form-control" id="pesan" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-danger">Kirim Pesan</button>
+      </form>
+    </div>
+
+    <!-- INFO KONTAK -->
+    <div class="col-md-6">
+      <div class="bg-light p-4 rounded shadow-sm">
+        <h5>Alamat Markas:</h5>
+        <p>Jl. Raya Touring No.99, Jakarta Selatan</p>
+
+        <h5>Email:</h5>
+        <p>info@aeroxclub.id</p>
+
+        <h5>Telepon / WhatsApp:</h5>
+        <p>+62 812-3456-7890</p>
+
+        <h5>Media Sosial:</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none">📷 Instagram: @aeroxclub</a></li>
+          <li><a href="#" class="text-decoration-none">📘 Facebook: Aerox Club Indonesia</a></li>
+          <li><a href="#" class="text-decoration-none">🐦 Twitter: @aeroxclub_id</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOOGLE MAPS -->
+  <div class="mt-5">
+    <h4 class="mb-3">Lokasi Kami</h4>
+    <div class="ratio ratio-16x9">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.489252763032!2d106.82715331531897!3d-6.200000295507747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x123456789abcdef!2sMarkas%20Airox%20Club!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid" 
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+  &copy; 2025 Club Motor Aerox. All rights reserved.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
